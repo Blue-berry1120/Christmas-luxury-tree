@@ -22,9 +22,23 @@ node server.js
 marry/
 ├─ index.html   # 页面主文件（HTML + CSS + JS 全在里面）
 ├─ server.js    # 本地静态服务器（Node.js，零依赖，默认端口 8080）
-├─ images/      # 页面使用的图片资源
 └─ .gitignore
 ```
+
+## 照片资源
+
+仓库里**没有附带图片**。页面会自动扫描 `./images/` 目录并挂到圣诞树上，把自己的照片放进去就能显示，例如：
+
+```
+images/
+├─ ky1.jpg
+├─ ky2.jpg
+└─ ky3.jpg
+```
+
+对应代码里的预加载列表在 `index.html` 的 `CONFIG.preload.images`；同时它还会自动尝试 `./images/(1).jpg` ~ `(200).jpg`，找不到就静默跳过。
+
+所以即使没有 `images/` 目录，页面也能正常打开，只是树上不会出现照片。
 
 ## 说明
 
